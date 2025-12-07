@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "QIctGfp4N1A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Hunter\\Desktop\\DEV\\TS2MP4\\TS2MP4.WinForms\\TS2MP4.WinForms.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Hunter\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\Hunter\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

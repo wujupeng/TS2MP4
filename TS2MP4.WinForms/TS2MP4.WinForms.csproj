@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>TS2MP4</AssemblyName>
+    <RootNamespace>TS2MP4</RootNamespace>
+    <ApplicationIcon>../ts2mp4.ico</ApplicationIcon>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup />
+</Project>

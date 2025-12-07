@@ -1,0 +1,10 @@
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\obj\Release\net48\TS2MP4.WinForms.csproj.AssemblyReference.cache
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\obj\Release\net48\TS2MP4.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\obj\Release\net48\TS2MP4.WinForms.AssemblyInfoInputs.cache
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\obj\Release\net48\TS2MP4.WinForms.AssemblyInfo.cs
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\obj\Release\net48\TS2MP4.WinForms.csproj.CoreCompileInputs.cache
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\bin\Release\net48\TS2MP4.exe.config
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\bin\Release\net48\TS2MP4.exe
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\bin\Release\net48\TS2MP4.pdb
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\obj\Release\net48\TS2MP4.exe
+C:\Users\Hunter\Desktop\DEV\TS2MP4\TS2MP4.WinForms\obj\Release\net48\TS2MP4.pdb
